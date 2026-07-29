@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: Please cite the accompanying paper when using FEGA.
+title: "FEGA: Feature-Effect Geometry Analysis"
+type: software
+authors:
+  - family-names: Hoang
+    given-names: Phu Gia
+  - family-names: Chatterjee
+    given-names: Anwoy
+contact:
+  - family-names: Hoang
+    given-names: Phu Gia
+    email: phu.hoang@tu-darmstadt.de
+version: 0.4.2
+license: Apache-2.0
+repository-code: https://github.com/UKPLab/FEGA
+preferred-citation:
+  type: article
+  title: >-
+    Sparse Autoencoders Encode Both Concepts and Functions: The Downstream
+    Geometry of Feature Effects
+  authors:
+    - family-names: Hoang
+      given-names: Phu Gia
+    - family-names: Chatterjee
+      given-names: Anwoy
+    - family-names: Chakraborty
+      given-names: Tanmoy
+    - family-names: Gurevych
+      given-names: Iryna
+    - family-names: Dutta
+      given-names: Subhabrata
+  year: 2026
+  url: https://arxiv.org/abs/2607.24645
