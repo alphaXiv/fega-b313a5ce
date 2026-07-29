@@ -7,6 +7,32 @@ shared_run_dir="${ORX_SHARED_RUN_DIR:-/tmp/fega-orx-run}"
 status_dir="${shared_run_dir}/status"
 summary_dir="${shared_run_dir}/summaries"
 log_dir="${shared_run_dir}/logs"
+
+# The shared PVC retains large per-seed activation/effect artifacts. The three
+# predecessor runs below are terminal and their aggregate evidence is preserved
+# in orx logs, so clear only those completed roots before resuming this
+# provisional maximum-context endpoint.
+cleanup_marker="/shared/.topk-min64-cleanup-v1"
+if [[ ! -f "${cleanup_marker}" ]]; then
+  if [[ "${shard_index}" == "0" ]]; then
+    rm -rf \
+      /shared/ravel-matryoshka-full \
+      /shared/ravel-topk-min16-screen \
+      /shared/ravel-topk-min32-screen
+    touch "${cleanup_marker}"
+    echo "FEGA_ORX_CLEANUP completed_prior_roots=matryoshka-full,topk-min16,topk-min32"
+  else
+    cleanup_wait_start="${SECONDS}"
+    while [[ ! -f "${cleanup_marker}" ]]; do
+      if (( SECONDS - cleanup_wait_start >= 900 )); then
+        echo "Timed out waiting for shared cleanup marker" >&2
+        exit 1
+      fi
+      sleep 5
+    done
+  fi
+fi
+
 mkdir -p "${status_dir}" "${summary_dir}" "${log_dir}"
 
 variant="topk"
