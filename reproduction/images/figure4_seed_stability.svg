@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#18212b}
+.title{font-size:26px;font-weight:700}.subtitle{font-size:15px;fill:#52616f}
+.axis{font-size:14px}.small{font-size:12px}.label{font-size:14px;font-weight:600}
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<text x="70.0" y="48.0" class="title" text-anchor="start">Value-like feature selection is stable across random seeds</text>
+<text x="70.0" y="75.0" class="subtitle" text-anchor="start">Each dot is one successful seed; support changes geometry eligibility, not upstream feature selection</text>
+<line x1="150.0" y1="550.0" x2="1080.0" y2="550.0" stroke="#d9e1e8" stroke-width="1"/>
+<text x="135.0" y="555.0" class="axis" text-anchor="end">500</text>
+<line x1="150.0" y1="442.5" x2="1080.0" y2="442.5" stroke="#d9e1e8" stroke-width="1"/>
+<text x="135.0" y="447.5" class="axis" text-anchor="end">600</text>
+<line x1="150.0" y1="335.0" x2="1080.0" y2="335.0" stroke="#d9e1e8" stroke-width="1"/>
+<text x="135.0" y="340.0" class="axis" text-anchor="end">700</text>
+<line x1="150.0" y1="227.5" x2="1080.0" y2="227.5" stroke="#d9e1e8" stroke-width="1"/>
+<text x="135.0" y="232.5" class="axis" text-anchor="end">800</text>
+<line x1="150.0" y1="120.0" x2="1080.0" y2="120.0" stroke="#d9e1e8" stroke-width="1"/>
+<text x="135.0" y="125.0" class="axis" text-anchor="end">900</text>
+<circle cx="233.0" cy="447.9" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="238.0" cy="476.9" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="243.0" cy="447.9" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="248.0" cy="475.8" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="253.0" cy="476.9" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="233.0" cy="455.4" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="238.0" cy="479.1" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="243.0" cy="501.6" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="248.0" cy="474.8" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="253.0" cy="447.9" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="233.0" cy="478.0" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="238.0" cy="433.9" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="243.0" cy="469.4" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="248.0" cy="473.7" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="253.0" cy="479.1" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="233.0" cy="474.8" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<line x1="208.0" y1="468.3" x2="278.0" y2="468.3" stroke="#18212b" stroke-width="4"/>
+<text x="243.0" y="580.0" class="label" text-anchor="middle">TopK</text>
+<text x="243.0" y="599.0" class="small" text-anchor="middle">min 8</text>
+<text x="243.0" y="618.0" class="small" text-anchor="middle">mean 576.0</text>
+<circle cx="419.0" cy="447.9" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="424.0" cy="476.9" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="429.0" cy="447.9" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="434.0" cy="475.8" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="439.0" cy="476.9" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="419.0" cy="455.4" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="424.0" cy="479.1" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="429.0" cy="501.6" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="434.0" cy="474.8" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="439.0" cy="447.9" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="419.0" cy="478.0" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="424.0" cy="433.9" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="429.0" cy="469.4" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="434.0" cy="473.7" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="439.0" cy="479.1" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="419.0" cy="474.8" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<line x1="394.0" y1="468.3" x2="464.0" y2="468.3" stroke="#18212b" stroke-width="4"/>
+<text x="429.0" y="580.0" class="label" text-anchor="middle">TopK</text>
+<text x="429.0" y="599.0" class="small" text-anchor="middle">min 16</text>
+<text x="429.0" y="618.0" class="small" text-anchor="middle">mean 576.0</text>
+<circle cx="605.0" cy="447.9" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="610.0" cy="476.9" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="615.0" cy="447.9" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="620.0" cy="475.8" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="625.0" cy="476.9" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="605.0" cy="455.4" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="610.0" cy="479.1" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="615.0" cy="501.6" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="620.0" cy="474.8" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="625.0" cy="447.9" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="605.0" cy="478.0" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="610.0" cy="433.9" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="615.0" cy="469.4" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="620.0" cy="473.7" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="625.0" cy="479.1" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<circle cx="605.0" cy="474.8" r="5.0" fill="#2f6f9f" stroke="white" stroke-width="1.2"/>
+<line x1="580.0" y1="468.3" x2="650.0" y2="468.3" stroke="#18212b" stroke-width="4"/>
+<text x="615.0" y="580.0" class="label" text-anchor="middle">TopK</text>
+<text x="615.0" y="599.0" class="small" text-anchor="middle">min 32</text>
+<text x="615.0" y="618.0" class="small" text-anchor="middle">mean 576.0</text>
+<circle cx="791.0" cy="184.5" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="796.0" cy="190.9" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="801.0" cy="155.5" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="806.0" cy="194.2" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="811.0" cy="179.1" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="791.0" cy="187.7" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="796.0" cy="160.8" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="801.0" cy="171.6" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="806.0" cy="186.7" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="811.0" cy="193.1" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="791.0" cy="207.1" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="796.0" cy="173.8" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="801.0" cy="190.9" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="806.0" cy="211.4" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="811.0" cy="213.5" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="791.0" cy="194.2" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<line x1="766.0" y1="187.2" x2="836.0" y2="187.2" stroke="#18212b" stroke-width="4"/>
+<text x="801.0" y="580.0" class="label" text-anchor="middle">Matryoshka</text>
+<text x="801.0" y="599.0" class="small" text-anchor="middle">min 8</text>
+<text x="801.0" y="618.0" class="small" text-anchor="middle">mean 837.5</text>
+<circle cx="977.0" cy="184.5" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="982.0" cy="190.9" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="987.0" cy="155.5" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="992.0" cy="194.2" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="997.0" cy="179.1" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="977.0" cy="187.7" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="982.0" cy="160.8" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="987.0" cy="171.6" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="992.0" cy="186.7" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="997.0" cy="193.1" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="977.0" cy="207.1" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="982.0" cy="173.8" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="987.0" cy="190.9" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="992.0" cy="211.4" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="997.0" cy="213.5" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<circle cx="977.0" cy="194.2" r="5.0" fill="#3f8f6b" stroke="white" stroke-width="1.2"/>
+<line x1="952.0" y1="187.2" x2="1022.0" y2="187.2" stroke="#18212b" stroke-width="4"/>
+<text x="987.0" y="580.0" class="label" text-anchor="middle">Matryoshka</text>
+<text x="987.0" y="599.0" class="small" text-anchor="middle">min 16</text>
+<text x="987.0" y="618.0" class="small" text-anchor="middle">mean 837.5</text>
+</svg>

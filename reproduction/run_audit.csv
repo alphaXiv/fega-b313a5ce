@@ -1,0 +1,13 @@
+experiment,run_id,commit,status,aggregate,measurement_use
+16-seed end-to-end smoke baseline,3398f116-6cb9-493a-813d-d413d9c1a203,03d6d7b,done,passed 16/16,setup and task smoke evidence
+LSC 128-example 64-family geometry,1b9ef7b9-e820-405a-ba35-74fd08635b23,d91b87f,done,passed 16/16,successful precursor measurements
+LSC full-context paper geometry,2f3e5412-48f2-4455-974e-36243327b5ef,52ac364,done,passed 16/16,claim eligible
+LSC 512 PCA-safe reporting,28c11479-2f82-492e-9f52-43f04f9dacf9,b3a4554,done,passed 16/16,claim eligible
+RAVEL time-bounded directional screen,617d1992-0da3-40b8-89b4-d99ced1482c4,1f0b976,done,passed 16/16,claim eligible
+TopK 16-seed full-profile confirmation,d422f7e2-aa82-4779-84f5-30b4c960b9f5,c356e03,done,passed 16/16,claim eligible
+Matryoshka 16-seed full-profile confirmation,168011d3-b086-4b7d-97f7-4cc49fc1dbf5,5e5bc22,done,passed 16/16,claim eligible
+TopK min-16 context coverage sensitivity,32995555-85dc-45a8-b715-0aa753e54f16,c7b27bf,done,passed 16/16,claim eligible
+TopK min-32 context coverage sensitivity,739027c8-b3a9-4ddb-a6a7-bbf8130ce6bd,322524c,done,passed 16/16,claim eligible
+Matryoshka min-16 context support sensitivity,94057c24-4114-4697-8d1c-d6933310de82,5c136be,done,passed 16/16,claim eligible
+RAVEL value-like replicated geometry,7463ce55-9877-46ab-a8a4-b6ee94c2e811,688d6bb,cancelled,no aggregate,excluded
+Matryoshka min-32 context support sensitivity,28d6efe3-8345-4ad5-8801-62f89db6aea2,df5a47b,cancelled,no aggregate,excluded

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#18212b}
+.title{font-size:26px;font-weight:700}.subtitle{font-size:15px;fill:#52616f}
+.axis{font-size:14px}.small{font-size:12px}.label{font-size:14px;font-weight:600}
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<text x="70.0" y="48.0" class="title" text-anchor="start">Higher support thresholds move rows out of structured classes</text>
+<text x="70.0" y="75.0" class="subtitle" text-anchor="start">Composition of all successful full-profile and sensitivity geometry rows</text>
+<text x="242.0" y="165.0" class="label" text-anchor="end">TopK · min 8</text>
+<rect x="260.0" y="130.0" width="483.5" height="62.0" fill="#eef3f7" rx="2.0"/>
+<text x="501.7" y="168.0" class="small" text-anchor="middle">57.9%</text>
+<rect x="743.5" y="130.0" width="118.6" height="62.0" fill="#8794a1" rx="2.0"/>
+<text x="802.8" y="168.0" class="small" text-anchor="middle">14.2%</text>
+<rect x="862.1" y="130.0" width="82.5" height="62.0" fill="#c55252" rx="2.0"/>
+<text x="903.3" y="168.0" class="small" text-anchor="middle">9.9%</text>
+<rect x="944.6" y="130.0" width="150.4" height="62.0" fill="#3f8f6b" rx="2.0"/>
+<text x="1019.8" y="168.0" class="small" text-anchor="middle">18.0%</text>
+<text x="242.0" y="257.0" class="label" text-anchor="end">Matryoshka · min 8</text>
+<rect x="260.0" y="222.0" width="472.4" height="62.0" fill="#eef3f7" rx="2.0"/>
+<text x="496.2" y="260.0" class="small" text-anchor="middle">56.6%</text>
+<rect x="732.4" y="222.0" width="137.2" height="62.0" fill="#8794a1" rx="2.0"/>
+<text x="801.0" y="260.0" class="small" text-anchor="middle">16.4%</text>
+<rect x="869.7" y="222.0" width="93.0" height="62.0" fill="#c55252" rx="2.0"/>
+<text x="916.2" y="260.0" class="small" text-anchor="middle">11.1%</text>
+<rect x="962.7" y="222.0" width="132.3" height="62.0" fill="#3f8f6b" rx="2.0"/>
+<text x="1028.8" y="260.0" class="small" text-anchor="middle">15.8%</text>
+<text x="242.0" y="349.0" class="label" text-anchor="end">TopK · min 16</text>
+<rect x="260.0" y="314.0" width="593.2" height="62.0" fill="#eef3f7" rx="2.0"/>
+<text x="556.6" y="352.0" class="small" text-anchor="middle">71.0%</text>
+<rect x="853.2" y="314.0" width="137.8" height="62.0" fill="#8794a1" rx="2.0"/>
+<text x="922.1" y="352.0" class="small" text-anchor="middle">16.5%</text>
+<rect x="990.9" y="314.0" width="54.6" height="62.0" fill="#c55252" rx="2.0"/>
+<rect x="1045.6" y="314.0" width="49.4" height="62.0" fill="#3f8f6b" rx="2.0"/>
+<text x="242.0" y="441.0" class="label" text-anchor="end">TopK · min 32</text>
+<rect x="260.0" y="406.0" width="669.2" height="62.0" fill="#eef3f7" rx="2.0"/>
+<text x="594.6" y="444.0" class="small" text-anchor="middle">80.1%</text>
+<rect x="929.2" y="406.0" width="115.8" height="62.0" fill="#8794a1" rx="2.0"/>
+<text x="987.1" y="444.0" class="small" text-anchor="middle">13.9%</text>
+<rect x="1045.0" y="406.0" width="37.2" height="62.0" fill="#c55252" rx="2.0"/>
+<rect x="1082.2" y="406.0" width="12.8" height="62.0" fill="#3f8f6b" rx="2.0"/>
+<text x="242.0" y="533.0" class="label" text-anchor="end">Matryoshka · min 16</text>
+<rect x="260.0" y="498.0" width="583.9" height="62.0" fill="#eef3f7" rx="2.0"/>
+<text x="551.9" y="536.0" class="small" text-anchor="middle">69.9%</text>
+<rect x="843.9" y="498.0" width="161.8" height="62.0" fill="#8794a1" rx="2.0"/>
+<text x="924.8" y="536.0" class="small" text-anchor="middle">19.4%</text>
+<rect x="1005.7" y="498.0" width="57.7" height="62.0" fill="#c55252" rx="2.0"/>
+<rect x="1063.5" y="498.0" width="31.5" height="62.0" fill="#3f8f6b" rx="2.0"/>
+<line x1="260.0" y1="590.0" x2="260.0" y2="598.0" stroke="#18212b" stroke-width="1.5"/>
+<text x="260.0" y="620.0" class="axis" text-anchor="middle">0%</text>
+<line x1="427.0" y1="590.0" x2="427.0" y2="598.0" stroke="#18212b" stroke-width="1.5"/>
+<text x="427.0" y="620.0" class="axis" text-anchor="middle">20%</text>
+<line x1="594.0" y1="590.0" x2="594.0" y2="598.0" stroke="#18212b" stroke-width="1.5"/>
+<text x="594.0" y="620.0" class="axis" text-anchor="middle">40%</text>
+<line x1="761.0" y1="590.0" x2="761.0" y2="598.0" stroke="#18212b" stroke-width="1.5"/>
+<text x="761.0" y="620.0" class="axis" text-anchor="middle">60%</text>
+<line x1="928.0" y1="590.0" x2="928.0" y2="598.0" stroke="#18212b" stroke-width="1.5"/>
+<text x="928.0" y="620.0" class="axis" text-anchor="middle">80%</text>
+<line x1="1095.0" y1="590.0" x2="1095.0" y2="598.0" stroke="#18212b" stroke-width="1.5"/>
+<text x="1095.0" y="620.0" class="axis" text-anchor="middle">100%</text>
+<rect x="250.0" y="92.0" width="17.0" height="17.0" fill="#eef3f7" rx="2.0"/>
+<text x="275.0" y="106.0" class="small" text-anchor="start">insufficient effect evidence</text>
+<rect x="440.0" y="92.0" width="17.0" height="17.0" fill="#8794a1" rx="2.0"/>
+<text x="465.0" y="106.0" class="small" text-anchor="start">undefined geometry</text>
+<rect x="590.0" y="92.0" width="17.0" height="17.0" fill="#c55252" rx="2.0"/>
+<text x="615.0" y="106.0" class="small" text-anchor="start">diffuse / unresolved</text>
+<rect x="745.0" y="92.0" width="17.0" height="17.0" fill="#3f8f6b" rx="2.0"/>
+<text x="770.0" y="106.0" class="small" text-anchor="start">structured</text>
+</svg>

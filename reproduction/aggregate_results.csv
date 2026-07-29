@@ -1,0 +1,11 @@
+task,configuration,profile,seeds,geometry_rows,evidence_bearing_rows,structured_rows,structured_all_pct,structured_evidence_pct,run_id,terminal_status,claim_eligible
+LSC,full context 128 examples,paper full,16,278,81,0,0.0000,0.0000,2f3e5412-48f2-4455-974e-36243327b5ef,done,yes
+LSC,full context 512 examples,PCA-safe full,16,160,47,0,0.0000,0.0000,28c11479-2f82-492e-9f52-43f04f9dacf9,done,yes
+RAVEL,ReLU screen,time-bounded,6,54269,11649,5354,9.8666,45.9610,617d1992-0da3-40b8-89b4-d99ced1482c4,done,yes
+RAVEL,TopK screen,time-bounded,5,6840,1648,1193,17.4415,72.3908,617d1992-0da3-40b8-89b4-d99ced1482c4,done,yes
+RAVEL,Matryoshka screen,time-bounded,5,9676,2232,1536,15.8743,68.8172,617d1992-0da3-40b8-89b4-d99ced1482c4,done,yes
+RAVEL,TopK min 8,paper full,16,21892,6107,3944,18.0157,64.5816,d422f7e2-aa82-4779-84f5-30b4c960b9f5,done,yes
+RAVEL,Matryoshka min 8,paper full,16,30860,8328,4890,15.8458,58.7176,168011d3-b086-4b7d-97f7-4cc49fc1dbf5,done,yes
+RAVEL,TopK min 16,time-bounded,16,21892,2728,1296,5.9200,47.5073,32995555-85dc-45a8-b715-0aa753e54f16,done,yes
+RAVEL,TopK min 32,time-bounded,16,21892,1310,335,1.5302,25.5725,739027c8-b3a9-4ddb-a6a7-bbf8130ce6bd,done,yes
+RAVEL,Matryoshka min 16,time-bounded,16,30860,3300,1166,3.7784,35.3333,94057c24-4114-4697-8d1c-d6933310de82,done,yes

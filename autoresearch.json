@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "paperId": "2607.24645",
+  "title": "Task-dependent downstream geometry of SAE features",
+  "description": "Ten successful Kubernetes runs reproduce the qualitative contrast between structured value-like effects and diffuse pointer-like effects, while revealing strong context-support sensitivity.",
+  "verdict": "partially-reproduced",
+  "reportPath": "reproduction/report.md",
+  "notebookPath": "reproduction/notebook.py",
+  "compute": {
+    "backend": "kubernetes",
+    "gpuModel": "NVIDIA RTX PRO 6000 Blackwell",
+    "gpuCount": 16,
+    "wallHours": 11.883804
+  }
+}

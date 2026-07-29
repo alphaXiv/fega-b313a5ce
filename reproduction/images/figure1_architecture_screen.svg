@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#18212b}
+.title{font-size:26px;font-weight:700}.subtitle{font-size:15px;fill:#52616f}
+.axis{font-size:14px}.small{font-size:12px}.label{font-size:14px;font-weight:600}
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<text x="70.0" y="48.0" class="title" text-anchor="start">Structured downstream effects appear across SAE architectures</text>
+<text x="70.0" y="75.0" class="subtitle" text-anchor="start">Successful 16-shard RAVEL screen; percentages aggregate feature–seed rows</text>
+<line x1="105.0" y1="550.0" x2="1105.0" y2="550.0" stroke="#d9e1e8" stroke-width="1"/>
+<text x="90.0" y="555.0" class="axis" text-anchor="end">0</text>
+<line x1="105.0" y1="442.5" x2="1105.0" y2="442.5" stroke="#d9e1e8" stroke-width="1"/>
+<text x="90.0" y="447.5" class="axis" text-anchor="end">20</text>
+<line x1="105.0" y1="335.0" x2="1105.0" y2="335.0" stroke="#d9e1e8" stroke-width="1"/>
+<text x="90.0" y="340.0" class="axis" text-anchor="end">40</text>
+<line x1="105.0" y1="227.5" x2="1105.0" y2="227.5" stroke="#d9e1e8" stroke-width="1"/>
+<text x="90.0" y="232.5" class="axis" text-anchor="end">60</text>
+<line x1="105.0" y1="120.0" x2="1105.0" y2="120.0" stroke="#d9e1e8" stroke-width="1"/>
+<text x="90.0" y="125.0" class="axis" text-anchor="end">80</text>
+<line x1="105.0" y1="120.0" x2="105.0" y2="550.0" stroke="#18212b" stroke-width="1.5"/>
+<line x1="105.0" y1="550.0" x2="1105.0" y2="550.0" stroke="#18212b" stroke-width="1.5"/>
+<rect x="187.7" y="496.9" width="78.0" height="53.1" fill="#2f6f9f" rx="6.0"/>
+<text x="226.7" y="486.9" class="label" text-anchor="middle">9.9%</text>
+<rect x="277.7" y="303.0" width="78.0" height="247.0" fill="#d97736" rx="6.0"/>
+<text x="316.7" y="293.0" class="label" text-anchor="middle">46.0%</text>
+<text x="271.7" y="584.0" class="label" text-anchor="middle">ReLU</text>
+<text x="271.7" y="605.0" class="small" text-anchor="middle">6 seeds</text>
+<rect x="521.0" y="456.3" width="78.0" height="93.7" fill="#2f6f9f" rx="6.0"/>
+<text x="560.0" y="446.3" class="label" text-anchor="middle">17.4%</text>
+<rect x="611.0" y="160.9" width="78.0" height="389.1" fill="#d97736" rx="6.0"/>
+<text x="650.0" y="150.9" class="label" text-anchor="middle">72.4%</text>
+<text x="605.0" y="584.0" class="label" text-anchor="middle">TopK</text>
+<text x="605.0" y="605.0" class="small" text-anchor="middle">5 seeds</text>
+<rect x="854.3" y="464.7" width="78.0" height="85.3" fill="#2f6f9f" rx="6.0"/>
+<text x="893.3" y="454.7" class="label" text-anchor="middle">15.9%</text>
+<rect x="944.3" y="180.1" width="78.0" height="369.9" fill="#d97736" rx="6.0"/>
+<text x="983.3" y="170.1" class="label" text-anchor="middle">68.8%</text>
+<text x="938.3" y="584.0" class="label" text-anchor="middle">Matryoshka</text>
+<text x="938.3" y="605.0" class="small" text-anchor="middle">5 seeds</text>
+<text x="105.0" y="108.0" class="small" text-anchor="start">Structured rows (%)</text>
+<rect x="755.0" y="91.0" width="18.0" height="18.0" fill="#2f6f9f" rx="3.0"/>
+<text x="782.0" y="106.0" class="small" text-anchor="start">all geometry rows</text>
+<rect x="915.0" y="91.0" width="18.0" height="18.0" fill="#d97736" rx="3.0"/>
+<text x="942.0" y="106.0" class="small" text-anchor="start">evidence-bearing rows</text>
+</svg>

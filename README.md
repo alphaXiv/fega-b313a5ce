@@ -40,6 +40,18 @@ features, which implement context-dependent operations and almost always induce
 a diffused geometry. Our work characterizes SAE feature geometry in effect
 space, connecting feature geometry, steering, and semantic multiplicity.
 
+## Autonomous reproduction
+
+An independent 16-GPU Kubernetes campaign produced ten successful, terminally
+logged runs. The resulting package reports a partial reproduction: value-like
+RAVEL features frequently show structured downstream effects, pointer-like LSC
+features remain diffuse despite causal importance, and the measured structured
+fraction is strongly context-support-sensitive.
+
+- [Read the detailed reproduction report](reproduction/report.md)
+- [Inspect the self-contained marimo notebook](reproduction/notebook.py)
+- [Open the notebook in Molab](https://molab.marimo.io/github/alphaXiv/fega-b313a5ce/blob/main/reproduction/notebook.py)
+
 ## Overview
 
 FEGA removes one active SAE feature in many contexts and records how the output
