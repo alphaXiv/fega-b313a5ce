@@ -48,11 +48,10 @@ for task in ${tasks}; do
     task_num_families="${SMOKE_TT_FAMILIES:-1}"
     task_extra_args="--max-candidates-per-family ${SMOKE_TT_MAX_CANDIDATES_PER_FAMILY:-8000}"
   elif [[ "${task}" == "wc" ]]; then
-    # Some deterministic seeds yield only two model-correct examples for a WC
-    # family. Eight families preserve 16-example balance at quota two while
-    # increasing contextual coverage relative to the generic smoke default.
-    task_num_families="${SMOKE_WC_FAMILIES:-8}"
-    task_extra_args="--max-candidates-per-family ${SMOKE_WC_MAX_CANDIDATES_PER_FAMILY:-8000}"
+    # Some deterministic WC families have a near-zero Gemma acceptance rate.
+    # Draw a larger deterministic family pool and keep the first four families
+    # that fill their quota, preserving the final four-family balance.
+    task_extra_args="--max-candidates-per-family ${SMOKE_WC_MAX_CANDIDATES_PER_FAMILY:-8000} --family-pool-multiplier ${SMOKE_WC_FAMILY_POOL_MULTIPLIER:-4}"
   elif [[ "${task}" == "prontoqa" ]]; then
     # One-shot PrOntoQA keeps the smoke test focused on environment and path
     # health instead of being dominated by per-support-slot acceptance tails.
