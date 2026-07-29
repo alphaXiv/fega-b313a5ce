@@ -41,7 +41,12 @@ python -m sae_bench.evals.icl_features.preflight \
 for task in ${tasks}; do
   task_extra_args="--max-candidates-per-family ${SMOKE_MAX_CANDIDATES_PER_FAMILY:-1000}"
   task_num_families="${num_families}"
-  if [[ "${task}" == "tt" ]]; then
+  if [[ "${task}" == "lsc" ]]; then
+    # Larger contextual studies encounter occasional random LSC families with
+    # no model-correct queries. Preserve the requested final family count and
+    # balance by selecting viable families from a deterministic candidate pool.
+    task_extra_args="${task_extra_args} --family-pool-multiplier ${SMOKE_LSC_FAMILY_POOL_MULTIPLIER:-4}"
+  elif [[ "${task}" == "tt" ]]; then
     # Tiny TT smoke runs can be brittle because some translation families have
     # very low Gemma first-token acceptance. Keep the smoke end-to-end while
     # leaving the full dataset-generation settings unchanged.
