@@ -30,6 +30,7 @@ def main() -> None:
     for path in sorted(args.result_root.rglob("ablation_summary.json")):
         payload = read_json(path)
         results = payload["results"]
+        analysis_filter = payload["analysis_filter"]
         selected = results["selected_ablation"]
         random_control = results["random_control_summary"]
         ablations.append(
@@ -38,6 +39,12 @@ def main() -> None:
                 "sae_id": payload["sae_id"],
                 "features": payload["selected_feature_count"],
                 "baseline_accuracy": results["baseline"]["accuracy"],
+                "full_dataset_baseline_accuracy": analysis_filter[
+                    "full_dataset_baseline_accuracy"
+                ],
+                "excluded_baseline_incorrect": analysis_filter[
+                    "excluded_baseline_incorrect_count"
+                ],
                 "ablated_accuracy": selected["accuracy"],
                 "accuracy_drop": selected["accuracy_drop"],
                 "mcnemar_p_one_sided": selected["drop_significance"][

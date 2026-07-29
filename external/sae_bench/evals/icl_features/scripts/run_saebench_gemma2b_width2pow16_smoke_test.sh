@@ -47,6 +47,10 @@ for task in ${tasks}; do
     # leaving the full dataset-generation settings unchanged.
     task_num_families="${SMOKE_TT_FAMILIES:-1}"
     task_extra_args="--max-candidates-per-family ${SMOKE_TT_MAX_CANDIDATES_PER_FAMILY:-8000}"
+  elif [[ "${task}" == "wc" ]]; then
+    # Some deterministic seeds have a low Gemma acceptance tail for a family.
+    # Keep the family-balanced smoke invariant while allowing more candidates.
+    task_extra_args="--max-candidates-per-family ${SMOKE_WC_MAX_CANDIDATES_PER_FAMILY:-8000}"
   elif [[ "${task}" == "prontoqa" ]]; then
     # One-shot PrOntoQA keeps the smoke test focused on environment and path
     # health instead of being dominated by per-support-slot acceptance tails.
@@ -95,6 +99,8 @@ for uid in "${relu_uid}" "${topk_uid}" "${matryoshka_uid}"; do
     --random-trials "${SMOKE_RANDOM_TRIALS:-2}" \
     --random-match-pool-size "${SMOKE_RANDOM_MATCH_POOL_SIZE:-10}" \
     --expected-examples "${target_examples}" \
+    --allow-imperfect-baseline \
+    --baseline-correct-only \
     --overwrite
 done
 

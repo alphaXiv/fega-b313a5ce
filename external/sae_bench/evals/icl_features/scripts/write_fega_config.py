@@ -115,8 +115,6 @@ def _apply_smoke_profile(config: dict) -> None:
             "workers": 1,
             "checkpoint_flush_features": 1,
             "k_values": [1, 2],
-            "n_min": 2,
-            "min_mode_count": 1,
             "resample_rounds": 1,
             "n_init": 1,
             "max_iter": 30,
