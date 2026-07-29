@@ -7,6 +7,23 @@ shared_run_dir="${ORX_SHARED_RUN_DIR:-/tmp/fega-orx-run}"
 status_dir="${shared_run_dir}/status"
 summary_dir="${shared_run_dir}/summaries"
 log_dir="${shared_run_dir}/logs"
+
+# Terminal evidence from earlier nodes is retained by orx logs. Their persistent
+# FEGA tensors are much larger than the summaries and exhaust the shared PVC, so
+# reclaim only those explicit, completed/cancelled experiment roots once.
+cleanup_marker="/shared/.matryoshka-full-cleanup-v1"
+if [[ "${shard_index}" == "0" ]]; then
+  rm -rf \
+    /shared/ravel-replicates \
+    /shared/ravel-screen \
+    /shared/ravel-topk-full
+  touch "${cleanup_marker}"
+else
+  while [[ ! -f "${cleanup_marker}" ]]; do
+    sleep 2
+  done
+fi
+
 mkdir -p "${status_dir}" "${summary_dir}" "${log_dir}"
 
 variant="matryoshka"
