@@ -275,7 +275,7 @@ def _write_fega_config(
     phases = config["phases"]
     phases["data_prep"]["enabled"] = True
     phases["data_prep"]["max_contexts"] = 64
-    phases["data_prep"]["min_contexts"] = 32
+    phases["data_prep"]["min_contexts"] = 64
     phases["data_prep"]["readouts"] = ["final_resid"]
     phases["data_prep"]["gram_cache"] = True
     phases["compute_effect"]["enabled"] = True
