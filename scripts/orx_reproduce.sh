@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+exec bash scripts/orx_ravel_reproduce.sh
+
 shard_index="${JOB_COMPLETION_INDEX:-0}"
 shard_count="${ORX_SHARD_COUNT:-16}"
 shared_run_dir="${ORX_SHARED_RUN_DIR:-/tmp/fega-orx-run}"
