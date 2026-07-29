@@ -12,7 +12,7 @@ mkdir -p "${status_dir}" "${summary_dir}" "${log_dir}"
 variant="topk"
 sae_location="gemma-2-2b_top_k_width-2pow16_date-0107/resid_post_layer_12/trainer_2"
 
-replicate_root="${ORX_RAVEL_ROOT:-/shared/ravel-topk-full}/${variant}/seed-${shard_index}"
+replicate_root="${ORX_RAVEL_ROOT:-/shared/ravel-topk-min16-screen}/${variant}/seed-${shard_index}"
 result_root="${replicate_root}/results"
 data_root="${replicate_root}/data"
 download_saes_dir="${replicate_root}/downloaded_saes"
@@ -35,7 +35,7 @@ mkdir -p \
   "${download_saes_dir}"
 
 echo "FEGA_ORX_SHARD_START index=${shard_index} seed=${shard_index} count=${shard_count}"
-echo "FEGA_ORX_CONFIG task=ravel entity=city attribute=Country variant=${variant} entities=100 templates=30 pairs_per_attribute=1000 geometry_profile=paper_full"
+echo "FEGA_ORX_CONFIG task=ravel entity=city attribute=Country variant=${variant} entities=100 templates=30 pairs_per_attribute=1000 min_contexts=16 geometry_profile=time_bounded_screen"
 nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader || true
 
 set +e
