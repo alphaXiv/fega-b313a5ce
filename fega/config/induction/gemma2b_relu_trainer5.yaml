@@ -118,7 +118,7 @@ phases:
     threshold_profile: paper # single published FEGA threshold profile
     atlas_include_insufficient_evidence: false
     map_enabled: true
-    embedding: auto
+    embedding: pca
     seed: null
     eps: 1.0e-12
     write_csv: true
