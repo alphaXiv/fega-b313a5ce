@@ -33,7 +33,7 @@ shard_log="${log_dir}/shard-${shard_index}.log"
 shard_summary="${summary_dir}/shard-${shard_index}.json"
 
 echo "FEGA_ORX_SHARD_START index=${shard_index} seed=${shard_index} count=${shard_count}"
-echo "FEGA_ORX_CONFIG examples=128 families=64 tasks=lsc saes=relu,topk,matryoshka_topk geometry_profile=paper random_trials=10"
+echo "FEGA_ORX_CONFIG examples=512 families=64 queries_per_family=8 tasks=lsc saes=relu,topk,matryoshka_topk geometry_profile=paper random_trials=10"
 nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader || true
 
 set +e
@@ -44,10 +44,12 @@ bash -c '
   uv run --frozen python scripts/bootstrap/install_vmf_spherecluster_patch.py
   uv run --frozen python scripts/bootstrap/install_vmf_spherecluster_patch.py --check
   SMOKE_SEED="${JOB_COMPLETION_INDEX:-0}" \
-  SMOKE_EXAMPLES=128 \
+  SMOKE_EXAMPLES=512 \
   SMOKE_FAMILIES=64 \
   SMOKE_GEOMETRY_FEATURES=16 \
   SMOKE_RANDOM_TRIALS=10 \
+  SMOKE_DISCOVERY_BATCH_SIZE=32 \
+  SMOKE_ABLATION_BATCH_SIZE=32 \
   TASKS=lsc \
   SMOKE_DATA_ROOT="'"${data_root}"'" \
   RESULT_ROOT="'"${result_root}"'" \
