@@ -10,6 +10,7 @@ sae_locations="${relu_location} ${topk_location} ${matryoshka_location}"
 tasks="${TASKS:-lsc wc tt prontoqa}"
 target_examples="${SMOKE_EXAMPLES:-16}"
 num_families="${SMOKE_FAMILIES:-4}"
+seed="${SMOKE_SEED:-0}"
 data_root="${SMOKE_DATA_ROOT:-data/icl_features_smoke}"
 result_root="${RESULT_ROOT:-results/sae_geometry_smoke}"
 discovery_root="${DISCOVERY_ROOT:-data/induction_feature_outputs/$(basename "${result_root}")}"
@@ -54,6 +55,7 @@ for task in ${tasks}; do
   TASKS="${task}" \
   MODEL_NAME="${model_name}" \
   DEVICE="${device}" \
+  SEED="${seed}" \
   TARGET_EXAMPLES="${target_examples}" \
   NUM_FAMILIES="${task_num_families}" \
   BATCH_SIZE="${SMOKE_GENERATION_BATCH_SIZE:-16}" \

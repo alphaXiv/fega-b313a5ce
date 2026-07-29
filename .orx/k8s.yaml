@@ -1,0 +1,66 @@
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: fega-shared-{{ORX_RUN}}
+spec:
+  accessModes:
+    - ReadWriteMany
+  resources:
+    requests:
+      storage: 500Gi
+  storageClassName: shared-vast
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: fega-reproduction-{{ORX_RUN}}
+spec:
+  completionMode: Indexed
+  completions: 16
+  parallelism: 16
+  backoffLimitPerIndex: 0
+  maxFailedIndexes: 0
+  activeDeadlineSeconds: 72000
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: run
+          image: ghcr.io/astral-sh/uv:python3.10-bookworm
+          imagePullPolicy: IfNotPresent
+          command:
+            - bash
+            - -lc
+            - >-
+              apt-get update &&
+              DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends
+              git ca-certificates build-essential libgl1 libglib2.0-0 &&
+              rm -rf /var/lib/apt/lists/* &&
+              eval "$ORX_SCRIPT"
+          env:
+            - name: JOB_COMPLETION_INDEX
+              valueFrom:
+                fieldRef:
+                  fieldPath: metadata.annotations['batch.kubernetes.io/job-completion-index']
+            - name: ORX_SHARD_COUNT
+              value: "16"
+            - name: ORX_SHARED_RUN_DIR
+              value: /shared/runs/{{ORX_RUN}}
+            - name: ORX_CACHE_ROOT
+              value: /shared/cache
+          resources:
+            requests:
+              nvidia.com/gpu: "1"
+              cpu: "8"
+              memory: 64Gi
+            limits:
+              nvidia.com/gpu: "1"
+              cpu: "8"
+              memory: 64Gi
+          volumeMounts:
+            - name: shared
+              mountPath: /shared
+      volumes:
+        - name: shared
+          persistentVolumeClaim:
+            claimName: fega-shared-{{ORX_RUN}}
