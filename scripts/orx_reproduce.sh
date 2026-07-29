@@ -33,7 +33,7 @@ shard_log="${log_dir}/shard-${shard_index}.log"
 shard_summary="${summary_dir}/shard-${shard_index}.json"
 
 echo "FEGA_ORX_SHARD_START index=${shard_index} seed=${shard_index} count=${shard_count}"
-echo "FEGA_ORX_CONFIG examples=128 families=64 tasks=lsc saes=relu,topk,matryoshka_topk geometry_features=16 random_trials=10"
+echo "FEGA_ORX_CONFIG examples=128 families=64 tasks=lsc saes=relu,topk,matryoshka_topk geometry_profile=paper random_trials=10"
 nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader || true
 
 set +e

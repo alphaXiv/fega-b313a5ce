@@ -122,7 +122,7 @@ run_geometry() {
   SAE_UID="${uid}" \
   FEGA_CONFIG="${task_root}/fega_config_smoke.yaml" \
   FEGA_OUTPUT_ROOT="${task_root}/fega" \
-  FEGA_SMOKE=1 \
+  FEGA_SMOKE=0 \
   FEGA_SMOKE_MAX_FEATURES="${SMOKE_GEOMETRY_FEATURES:-2}" \
   FEGA_RESUME=0 \
   DOWNLOAD_SAES_DIR="${download_saes_dir}" \
