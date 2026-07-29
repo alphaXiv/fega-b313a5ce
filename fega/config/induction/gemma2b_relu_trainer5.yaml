@@ -73,43 +73,43 @@ phases:
     enabled: true
     backend: dense_cpu
     resume: true
-    checkpoint_flush_features: 4
+    checkpoint_flush_features: 64
     effect_space: pre_softcap_logits
-    max_vocab_buffers: 16
-    workers: 16
+    max_vocab_buffers: 8
+    workers: 8
     k_values: [1, 2, 3, 4]
     bic_tolerance: 1.0e-9
     resample_fraction: 0.80
-    resample_rounds: 8
+    resample_rounds: 2
     seed: null
-    n_init: 4
-    max_iter: 200
+    n_init: 1
+    max_iter: 100
 
   stability:
     enabled: true
     effect_space: final_resid
-    workers: 16
+    workers: 8
     seed: null
     scalar:
       enabled: true
-      bootstrap_rounds: 200
+      bootstrap_rounds: 20
       ci_quantiles: [0.025, 0.975]
     subspace:
       enabled: true
       k_values: [1, 2, 3, 4, 8]
       resample_fraction: 0.75
-      resample_rounds: 20
+      resample_rounds: 3
       angle_p90_quantile: 0.90
       eig_floor: 1.0e-8
     sample_size:
       enabled: true
       target_sizes: [8, 16, 32, 64, 128, 256]
-      subset_rounds: 20
-      strong_subset_rounds: 50
-      max_enumerated_subsets: 20
+      subset_rounds: 3
+      strong_subset_rounds: 5
+      max_enumerated_subsets: 5
     leave_out:
       enabled: true
-      max_leave_two_out_pairs: 20
+      max_leave_two_out_pairs: 5
       min_group_count: 2
       min_group_size: 2
 
